@@ -1,0 +1,9 @@
+core_platform:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      role: DBT_EXECUTOR_ROLE
+      warehouse: DBT_WH
+      database: DBT_ANALYTICS
+      schema: DBT
